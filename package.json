@@ -18,6 +18,7 @@
     "tailwind-merge": "latest"
   },
   "devDependencies": {
+    "autoprefixer": "latest",
     "typescript": "latest",
     "@types/node": "latest",
     "@types/react": "latest",
