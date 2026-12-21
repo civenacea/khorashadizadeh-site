@@ -1,7 +1,7 @@
 "use client";
 
-import Hero from '../components/Hero';
-import BentoGrid from '../components/BentoGrid';
+import Hero from '../components/hero';
+import BentoGrid from '../components/bentoGrid';
 
 export default function Home() {
   return (
