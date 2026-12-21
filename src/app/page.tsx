@@ -1,5 +1,7 @@
-import Hero from '@/components/Hero';
-import BentoGrid from '@/components/BentoGrid'; // مطمئن شو این فایل هم در src/components هست
+"use client";
+
+import Hero from '../components/Hero';
+import BentoGrid from '../components/BentoGrid';
 
 export default function Home() {
   return (
